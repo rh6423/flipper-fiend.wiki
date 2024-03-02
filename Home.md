@@ -1,8 +1,8 @@
-#Welcome to the flipper-fiend wiki! 
+# Welcome to the flipper-fiend wiki! 
 
 This will be a resource for the FlipperFiend app when it's released. It will also be a repository of general knowledge for alt-platform VPX users.
 
-##Here are ten things I’ve learned about VPX on my Mac so far:
+## Here are ten things I’ve learned about VPX on my Mac so far:
 
 1. Standalone builds (basically nightlies) are available from the official [vpinball GitHub actions page](https://github.com/vpinball/vpinball/actions). Standalone branch builds are plentiful, some may be more broken than others.
 

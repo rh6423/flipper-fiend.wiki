@@ -1,4 +1,4 @@
-# Welcome to the flipper-fiend wiki! 
+# Wiki - Flipper Fiend and VPX Standalone resources
 
 This will be a resource for the FlipperFiend app when it's released. It will also be a repository of general knowledge for alt-platform VPX users.
 

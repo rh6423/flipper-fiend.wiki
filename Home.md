@@ -23,3 +23,7 @@ This will be a resource for the FlipperFiend app when it's released. It will als
 9. DMD support is pretty solid, but you might have to edit the VBS.
 
 10. Streaming the playfield to a vertical iPad over airplay works with some extra lag. Streaming backglass/dmd to iPad over airplay would be awesome.
+
+
+## Multiscreen and directB2s support
+Macs can drive multiple displays without too much hardship. Airplay isn't great for playfields due to latency, but it's just fine for a DMD. The challenge I've encountered is directB2s support. Batocera Linux has solved for it, and the repo I'm looking at right now is [VPXDS](https://github.com/jsm174/vpxds). If it'll build on a Mac, it might be all we need. I'll update when I do some testing (or someone jump in and see if it builds).

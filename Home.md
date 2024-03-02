@@ -1,6 +1,8 @@
-Welcome to the flipper-fiend wiki!
+#Welcome to the flipper-fiend wiki! 
 
-Here are nine things I’ve learned about VPX on my Mac so far:
+This will be a resource for the FlipperFiend app when it's released. It will also be a repository of general knowledge for alt-platform VPX users.
+
+##Here are nine things I’ve learned about VPX on my Mac so far:
 
 1. There are standalone fixes for many tables available from https://github.com/jsm174/vpx-standalone-scripts . You'll learn more doing the fixes yourself by hand, but this is easier. 
 

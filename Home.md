@@ -14,11 +14,10 @@ This will be a resource for the FlipperFiend app when it's released. It will als
 
 ## I want to make or mod tables on a non-windows platform
 
-To do it all today, you need Windows. I haven't found a way to assemble a .vpx file on a Mac. You can use vpxtool to extract the contents of a .vpx file, and you can tinker with the images, but you'll need a windows platform to reassemble it. Might be a way to do that using GitHub actions, but I'll leave that as an exercise for the reader.
-
-Script mods are straightforward, and can be left as .vbs sidecar files next to the .vpx. This opens up things like sound mods.
-
-Finally, if you're going to mod a table, check the download page for permission to mod. Many authors explicitly grant permission to mod without approval, many others want you to ask first.
+* To do it all today, you need Windows. I haven't found a way to assemble a .vpx file on a Mac.
+* You can use vpxtool to extract the contents of a .vpx file, and you can tinker with the images, but you'll need a windows platform to reassemble it. Might be a way to do that using GitHub actions, but I'll leave that as an exercise for the reader.
+* Script mods are straightforward, and can be left as .vbs sidecar files next to the .vpx. This opens up things like sound mods.
+* Finally, if you're going to mod a table, check the download page for permission to mod. Many authors explicitly grant permission to mod without approval, many others want you to ask first.
 
 ## Here are some other things I’ve learned about VPX on my Mac so far:
 

@@ -2,6 +2,10 @@
 
 This will be a resource for the FlipperFiend app when it's released. It will also be a repository of general knowledge for alt-platform VPX users.
 
+## VPX won't open on my Mac because the app is unsigned or the developer is not trusted
+
+You may need to [disable gatekeeper](https://github.com/rh6423/flipper-fiend/wiki/Running-unsigned-apps-(like-VPX)-on-macOS), run VPX, and re-enable. That link has instructions. Required on macOS 13 and 14 for sure.
+
 ## "The table I want to play won't run, what do I do?"
 
 (Assuming you're running VPX standalone on a non-Windows platform)

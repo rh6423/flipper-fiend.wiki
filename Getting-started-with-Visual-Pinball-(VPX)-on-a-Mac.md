@@ -12,27 +12,46 @@ There are "soft launched" release builds available from the [VPinball GitHub Act
 ## VPX directories
 On macOS a user's home directory is typically /Users/username. In terminal, you can also use the shortcut ~/ for /Users/username. Installing and running VPX for the first time creates a couple of directories in your home directory. [PinMAME](https://github.com/vpinball/pinmame) is a helper app bundled with VPX that simulates the electronic hardware found in many pinball machines. You'll probably use the roms folder frequently, so you might want to create a shortcut.
 `$ ls -l ~/.pinmame/
+
 total 0
+
 drwxr-xr-x    9 legba  staff    288 Mar 22 08:25 altcolor
+
 drwxr-xr-x    7 legba  staff    224 Feb 24 20:15 altsound
+
 drwxr-xr-x  261 legba  staff   8352 Mar 27 23:09 cfg
+
 drwxr-xr-x  264 legba  staff   8448 Mar 27 23:09 ini
+
 drwxr-xr-x   11 legba  staff    352 Mar 15 10:06 memcard
+
 drwxr-xr-x   17 legba  staff    544 Feb 21 07:52 music
+
 drwxr-xr-x  264 legba  staff   8448 Mar 27 23:09 nvram
+
 drwxr-xr-x  319 legba  staff  10208 Mar 27 23:09 roms
+
 drwxr-xr-x    5 legba  staff    160 Feb 17 15:18 samples`
 
 VPinball directory has some important configuration files.
 `$ ls -l ~/.vpinball/
+
 total 7328
+
 drwxr-xr-x  489 legba  staff    15648 Mar 27 23:09 Cache
+
 -rw-r--r--@   1 legba  staff     7477 Mar 28 10:34 VPReg.ini
+
 -rw-r--r--@   1 legba  staff    18249 Jan 30 00:58 VPinballX.bak
+
 -rw-r--r--@   1 legba  staff    29446 Mar 28 11:24 VPinballX.ini
+
 -rw-r--r--@   1 legba  staff      426 Mar 28 10:39 altsound.log
+
 -rw-r--r--@   1 legba  staff      613 Mar 24 17:45 gamecontrollerdb.txt
+
 drwxr-xr-x  157 legba  staff     5024 Mar 27 20:27 user
+
 -rw-r--r--    1 legba  staff  3269732 Mar 28 11:24 vpinball.log`
 
 **IMPORTANT**

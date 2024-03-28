@@ -2,17 +2,21 @@
 
 This will be a resource for the FlipperFiend app when it's released. It will also be a repository of general knowledge for alt-platform VPX users.
 
+## How do I install Visual Pinball/VPinball/VPX?
+
+Detailed instructions and a list of tables that work on my Mac can be found [here](https://github.com/rh6423/flipper-fiend/wiki/Getting-started-with-Visual-Pinball-(VPX)-on-a-Mac).
+
 ## VPX won't open on my Mac because the app is unsigned or the developer is not trusted
 
-You may need to [disable gatekeeper](https://github.com/rh6423/flipper-fiend/wiki/Running-unsigned-apps-(like-VPX)-on-macOS), run VPX, and re-enable. That link has instructions. Required on macOS 13 and 14 for sure.
+This is covered in [link above](https://github.com/rh6423/flipper-fiend/wiki/Getting-started-with-Visual-Pinball-(VPX)-on-a-Mac). You may need to [disable gatekeeper](https://github.com/rh6423/flipper-fiend/wiki/Running-unsigned-apps-(like-VPX)-on-macOS), run VPX, and re-enable. This is required on macOS 13 and 14 for sure, possibly other versions?
 
 ## "The table I want to play won't run, what do I do?"
 
 (Assuming you're running VPX standalone on a non-Windows platform)
 
-1. There are standalone fixes for many tables available from https://github.com/jsm174/vpx-standalone-scripts . If they have a patched script for the table you want to play, just download it (the .vbs file) and put it next to the VPX file for the table with the same name. This usually works. 
+1. There are standalone fixes for many tables available from [here](https://github.com/jsm174/vpx-standalone-scripts). If they have a patched script for the table you want to play, just download it (the .vbs file) and put it next to the VPX file for the table with the same name. This usually works. 
 
-2. Fix the table script by hand. https://github.com/vpinball/vpinball/blob/standalone/standalone/README.md#workarounds has solutions for common issues. DMD and DTArray fixes seem to be the most common ones needed. If you can do bash, .bat, python, powershell or any other programming language, VBS isn't all that hard.
+2. Fix the table script by hand. The [vpinball standalone GitHub page](https://github.com/vpinball/vpinball/blob/standalone/standalone/README.md#workarounds) has solutions for common issues. DMD and DTArray fixes seem to be the most common ones needed. If you can do bash, .bat, python, powershell or any other programming language, VBS isn't all that hard.
 
 3. Since you're already messing with the code, [there's a folder of text files in the VPX source code](https://github.com/vpinball/vpinball/tree/master/txt) that you should check out. CommandReference.txt will explain all those parameters in the VBS scripts that aren't defined locally. These are all the "built-in" VPX variables that can be used in a script.
 

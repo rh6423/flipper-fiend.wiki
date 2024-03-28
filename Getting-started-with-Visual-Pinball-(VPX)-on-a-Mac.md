@@ -44,7 +44,7 @@ On macOS a user's home directory is typically /Users/username. In terminal, you 
 * _Solid state (SS)_ pinball machines usually require a ROM file. This ROM simulates the electronics inside the machine. 
 * ROMs go in ~/.pinmame/roms folder. If Finder doesn't show you files and folders like .pinmame that start with a dot, you can open a terminal and run "open ~/.pinmame/roms" to open a finder for this folder.
 * [vpforums.org](https://www.vpforums.org) has ROMs for some games. There are also other archives of ROMs on the Internet. Consult local intellectual property law for your jurisdiction, and please obey all local laws and speed limits.
-* Electro-Mechanical (EM) tables (mostly those made before 1977) don't require a ROM.
+* _Electro-Mechanical (EM)_ tables (mostly those made before 1977) don't require a ROM.
 
 
 

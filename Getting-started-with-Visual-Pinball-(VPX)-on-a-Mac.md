@@ -5,7 +5,7 @@ There are "soft launched" release builds available from the [VPinball GitHub Act
 2. Double-click the zip file to extract
 3. Double-click the dmg file open the image
 4. Drag VPinballX_GL.app to (optionally) your Applications folder or to another location. The app file can be in a Pinball folder in your home directory where you also keep all your .vpx table files, or anywhere else you like.
-5. Once you move VPinballX_GL.app to its new home, double click on it. You may get warnings about running apps from untrusted developers. [This page](https://github.com/rh6423/flipper-fiend/wiki/Running-unsigned-apps-(like-VPX)-on-macOS) has help, and there's also a [https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/14.0/mac/14.0](doc from Apple).
+5. Once you move VPinballX_GL.app to its new home, double click on it. You may get warnings about running apps from untrusted developers. [This page](https://github.com/rh6423/flipper-fiend/wiki/Running-unsigned-apps-(like-VPX)-on-macOS) has help, and there's also a [doc from Apple](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/14.0/mac/14.0).
 6. Once you execute VPinballX_GL.app successfully, you should get the popup below. This tells you that VPinballX_GL.app is now registered as the app to open .vpx files, and that the necessary directories have been created in your home directory. VPX is now installed, so click OK.
 ![Warning dialog](https://github.com/rh6423/flipper-fiend/blob/main/images/warning.png)
 

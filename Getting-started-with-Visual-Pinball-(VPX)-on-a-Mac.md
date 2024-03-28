@@ -12,7 +12,7 @@ There are "soft launched" release builds available from the [VPinball GitHub Act
 ## VPX directories
 On macOS a user's home directory is typically /Users/username. In terminal, you can also use the shortcut ~/ for /Users/username. Installing and running VPX for the first time creates a couple of directories in your home directory. [PinMAME](https://github.com/vpinball/pinmame) is a helper app bundled with VPX that simulates the electronic hardware found in many pinball machines. You'll probably use the roms folder frequently, so you might want to create a shortcut.
 
-
+### PinMAME directory
 * $ ls -l ~/.pinmame/
 * total 0
 * drwxr-xr-x    9 legba  staff    288 Mar 22 08:25 altcolor
@@ -26,7 +26,7 @@ On macOS a user's home directory is typically /Users/username. In terminal, you 
 * drwxr-xr-x    5 legba  staff    160 Feb 17 15:18 samples
 
 
-VPinball directory has some important configuration files.
+### VPinball directory
 
 * $ ls -l ~/.vpinball/
 * total 7328

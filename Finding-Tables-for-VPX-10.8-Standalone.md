@@ -18,33 +18,32 @@ There are hundreds (if not thousands) of VPX tables to choose from. Some run on 
 
 ## Broadening your horizons
 VPX simulates 93 years of pinball history. 1930s to 1950s machines feel very alien to me, but the key eras from 1960s onward are worth exploring. If you're asking yourself "what should I play next?" here are some suggestions.
-1. Start with a table you know you like. See who authored the VPX table, who designed the physical table, who manufactured it, and what year it was made.
+### Start with a table you know you like. See who authored the VPX table, who designed the physical table, who manufactured it, and what year it was made.
 * You can find all this info at [the Internet Pinball Database](https://www.ipdb.org/), a comprehensive list of pinball tables with lots of detail and resources and pictures.
 * [Virtual Pinball Spreadsheet](https://virtual-pinball-spreadsheet.web.app) lets you search by all the criteria I mentioned.
 
-2. Use the [Pinside Top 100 lists](https://pinside.com/pinball/top-100) to get suggestions. There's an overall Top 100 (dominated by more modern solid state games) and an Electro Mechanical Top 100. 
+### Use the [Pinside Top 100 lists](https://pinside.com/pinball/top-100) to get suggestions. There's an overall Top 100 (dominated by more modern solid state games) and an Electro Mechanical Top 100. 
 
-3. EM machines to try
+### EM machines to try
 * Wizard! VPX v1.03 - pinball58 - there's a lot going on in this layout
 * 300 (Gottlieb 1975) team scampa123 mod  v1.1 - made for nudging
 * Zip-A-Doo (Bally 1970)_Teisen_MOD - this one captures the EM feel well. The train wrecks seem to happen in slow motion.
 
-4. Original Tables to try
+### Original Tables to try
 * They Live 2023 balutito mod
 * Re-animator Trilogy Pup Balutito Mod
 * Caballeros_del_Zodiaco - Spanish dialog, Anime Zodiac theme
 * JP's Wrath of Olympus v4.3 - lots to see and do here
 
-5. Drop Target Games - I love drop targets, you might too. These tend to be early solid state tables.
+### Drop Target Games - I love drop targets, you might too. These tend to be early solid state tables.
 * Eight Ball Deluxe (Bally 1981)_Bigus(MOD)2.0 - if you can get past the Marlboro Man on the backglass, this is a fun table.
 * JP's Seawitch (Stern 1980) v4.3 - drop targets taken to the extreme.
 * Target Alpha (Gottlieb 1976) - an EM drop target game
 
-6. 90s to today tables
+### 90s to today tables
 * Bond Final  timblo V1.10 - good to go out of the box
 * Monster Bash (Williams 1998) VPWmod v1.0 - get the fixed .vbs from vex-standalone-scripts
 * TOTAN4k 1.5 - Tales of the Arabian Nights is a classic that runs well. Get the fixed .vbs from vex-standalone-scripts
-* 
 
 ## A list of VPX tables that run with zero modification on macOS VPX 10.8
 All of these run without a .vbs sidecar file or any user modification on macOS VPX 10.8 Standalone.

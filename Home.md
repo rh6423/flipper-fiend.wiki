@@ -53,4 +53,4 @@ This is covered in [1. Installing VPX on macOS](https://github.com/rh6423/flippe
 
 
 ## Multiscreen and directB2s support
-Macs can drive multiple displays without too much hardship. Airplay isn't great for playfields due to latency, but it's just fine for a DMD. The challenge I've encountered is directB2s support. Batocera Linux has solved for it, and the repo I'm looking at right now is [VPXDS](https://github.com/jsm174/vpxds). If it'll build on a Mac, it might be all we need. I'll update when I do some testing (or someone jump in and see if it builds).
+Macs can drive multiple displays without too much hardship (although the M1 and M2 have a 2 display max). Airplay isn't great for playfields due to latency, but it's just fine for a DMD. Sidecar to a cabled iPad should work too. The challenge I've encountered is directB2s support. Batocera Linux has solved for it, and the repo I'm looking at right now is [VPXDS](https://github.com/jsm174/vpxds). If it'll build on a Mac, it might be all we need. I'll update when I do some testing (or someone jump in and see if it builds).

@@ -1,14 +1,20 @@
-# Wiki - Flipper Fiend and VPX Standalone resources
+# Flipper Fiend and macOS Visual Pinball VPX Grimoire
+_"It's like a wiki, but more eldritch"_
 
-This will be a resource for the FlipperFiend app when it's released. It will also be a repository of general knowledge for alt-platform VPX users.
+## Introduction and welcome
+When I started playing around with VPX on my Mac a few months ago, it was very much uncharted territory. You had to compile your own binary, and there wasn't a good one stop shop for documentation specific to VPX standalone on macOS. This wiki will attempt to give you all the info you need to get VPX up and running on your Mac.
 
-## How do I install Visual Pinball/VPinball/VPX?
+I run VPX on an M1 laptop with the built in display in Desktop Mode with exclusive fullscreen enabled. If you run windowed or multiscreen modes, your mileage may vary.
 
-Detailed instructions and a list of tables that work on my Mac can be found [here](https://github.com/rh6423/flipper-fiend/wiki/Getting-started-with-Visual-Pinball-(VPX)-on-a-Mac).
+**These 5 pages take you through everything step by step. They constitute sort of a v2 for this wiki. Below the links are some FAQs and such. These are what's still left of v1, and may duplicate some things from the v2 pages.**
+## [1. Installing VPX on macOS](https://github.com/rh6423/flipper-fiend/wiki/1.-Installing-Visual-Pinball-(VPX)-on-a-Mac)
+## [2. Finding and installing VPX tables](https://github.com/rh6423/flipper-fiend/wiki/2.-Finding-Tables-for-VPX-10.8-Standalone)
+## [3. Launching VPX tables](https://github.com/rh6423/flipper-fiend/wiki/3.-Launching-VPX-Tables-on-a-Mac)
+## [4. Configuring VPX tables](https://github.com/rh6423/flipper-fiend/wiki/4.-Configuring-VPX-Tables)
+## [5. VPX limitations on macOS](https://github.com/rh6423/flipper-fiend/wiki/5.-Limitations-of-VPX-on-Macs)
 
 ## VPX won't open on my Mac because the app is unsigned or the developer is not trusted
-
-This is covered in [link above](https://github.com/rh6423/flipper-fiend/wiki/Getting-started-with-Visual-Pinball-(VPX)-on-a-Mac). You may need to [disable gatekeeper](https://github.com/rh6423/flipper-fiend/wiki/Running-unsigned-apps-(like-VPX)-on-macOS), run VPX, and re-enable. This is required on macOS 13 and 14 for sure, possibly other versions?
+This is covered in [1. Installing VPX on macOS](https://github.com/rh6423/flipper-fiend/wiki/1.-Installing-Visual-Pinball-(VPX)-on-a-Mac). You may need to [disable gatekeeper](https://github.com/rh6423/flipper-fiend/wiki/Running-unsigned-apps-(like-VPX)-on-macOS), run VPX, and re-enable. This is required on macOS 13 and 14 for sure, possibly other versions?
 
 ## "The table I want to play won't run, what do I do?"
 
